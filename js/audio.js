@@ -17,7 +17,7 @@
             mainGain = audioContext.createGain();
 
             // Volumen general
-            mainGain.gain.value = 0.50;
+            mainGain.gain.value = 0.30;
 
             // Modulación suave del volumen (tremolo)
             modulation = audioContext.createOscillator();
