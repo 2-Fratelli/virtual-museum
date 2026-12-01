@@ -222,6 +222,7 @@ let pendingWelcomeAction = null;
   
     // Entrar al museo
     $("start-game").onclick = () => {
+      MuseumAudio.start();
       startMuseum();
 
       // Reproducir la introducción general únicamente en el lobby.
